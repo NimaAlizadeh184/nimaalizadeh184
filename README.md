@@ -12,7 +12,7 @@ I'm a developer building AI-powered tools across trading, sports prediction, gam
 | [autotrader-ai](https://github.com/NimaAlizadeh184/autotrader-ai) | Stock & crypto trading automation | — | — |
 | [additive-manufacturing-ai](https://github.com/NimaAlizadeh184/additive-manufacturing-ai) | AI tools for additive manufacturing | — | — |
 | [matbase-ai](https://github.com/NimaAlizadeh184/matbase-ai) | Materials properties database & search | — | — |
-| [gamelab-ai](https://github.com/NimaAlizadeh184/gamelab-ai) | Classic games with AI opponents | — | — |
+| [gamelab-ai](https://github.com/NimaAlizadeh184/gamelab-ai) | A browser-based game platform with 10 playable games | Next.js, TypeScript, Tailwind CSS, Vercel | [Live](https://gamelab-ai-six.vercel.app/) |
 | [nima-portfolio](https://github.com/NimaAlizadeh184/nima-portfolio) | Personal portfolio website | HTML, CSS, JavaScript, Vercel | [Live](https://alizadeh-nima.com) |
 | _Coming soon_ | — | — | — |
 | _Coming soon_ | — | — | — |
