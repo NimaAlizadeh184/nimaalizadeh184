@@ -1,6 +1,6 @@
 # Hi, I'm Nima
 
-I'm a developer building AI-powered tools across trading, sports prediction, gaming, and engineering domains.
+I'm a materials engineer building AI-powered tools for materials science, plus a few fun projects on the side.
 
 ---
 
@@ -12,5 +12,3 @@ I'm a developer building AI-powered tools across trading, sports prediction, gam
 | [Materials Database](https://github.com/NimaAlizadeh184/materials-database) | Materials properties database & search | FastAPI, Next.js, PostgreSQL, Claude API, Railway, Vercel | [Live](https://matbase-ai.vercel.app) |
 | [Game Arcade](https://github.com/NimaAlizadeh184/game-arcade) | A browser-based game platform with 10 playable games | Next.js, TypeScript, Tailwind CSS, Vercel | [Live](https://gamelab-ai-six.vercel.app/) |
 | [Portfolio Website](https://github.com/NimaAlizadeh184/nima-portfolio) | Personal portfolio website | HTML, CSS, JavaScript, Vercel | [Live](https://alizadeh-nima.com) |
-| _Coming soon_ | — | — | — |
-| _Coming soon_ | — | — | — |
