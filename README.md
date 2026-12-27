@@ -9,7 +9,7 @@ I'm a developer building AI-powered tools across trading, sports prediction, gam
 | Project | Description | Stack | Live URL |
 |---|---|---|---|
 | [Sports Predictor](https://github.com/NimaAlizadeh184/sports-predictor) | NBA game & player prediction web app | FastAPI, XGBoost, Railway | [Live](https://predict-sport-ai-production.up.railway.app) |
-| [Trading Bot](https://github.com/NimaAlizadeh184/trading-bot) | Stock & crypto trading automation | — | — |
+| [Trading Agent](https://github.com/NimaAlizadeh184/trading-agent) | Stock & crypto trading automation | — | — |
 | [Materials Processing](https://github.com/NimaAlizadeh184/materials-processing) | Materials processing methods & compatibility prediction | FastAPI, Next.js | — |
 | [Materials Database](https://github.com/NimaAlizadeh184/materials-database) | Materials properties database & search | FastAPI, Next.js, PostgreSQL, Claude API, Railway, Vercel | [Live](https://matbase-ai.vercel.app) |
 | [Browser Games](https://github.com/NimaAlizadeh184/browser-games) | A browser-based game platform with 10 playable games | Next.js, TypeScript, Tailwind CSS, Vercel | [Live](https://gamelab-ai-six.vercel.app/) |
