@@ -11,4 +11,4 @@ I'm a materials engineer building AI-powered tools for materials science, plus a
 | [Materials Processing](https://github.com/NimaAlizadeh184/materials-processing) | Materials processing methods & compatibility prediction | FastAPI, Next.js | — |
 | [Materials Database](https://github.com/NimaAlizadeh184/materials-database) | Materials properties database & search | FastAPI, Next.js, PostgreSQL, Claude API, Railway, Vercel | [Live](https://matbase-ai.vercel.app) |
 | [Game Arcade](https://github.com/NimaAlizadeh184/game-arcade) | A browser-based game platform with 10 playable games | Next.js, TypeScript, Tailwind CSS, Vercel | [Live](https://gamelab-ai-six.vercel.app/) |
-| [Portfolio Website](https://github.com/NimaAlizadeh184/nima-portfolio) | Personal portfolio website | HTML, CSS, JavaScript, Vercel | [Live](https://alizadeh-nima.com) |
+| Portfolio Website | Personal portfolio website | HTML, CSS, JavaScript, Vercel | [Live](https://alizadeh-nima.com) |
